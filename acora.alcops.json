@@ -4,12 +4,12 @@
             "AllowPattern": "^Acora Limited\\.$"
         },	
 		"RequiredFeatures": ["NoImplicitWith"],
-		"DisallowSuppressWarnings": true
+		"DisallowSuppressWarnings": true,
         "ResourceExposurePolicy": {
             "AllowDebugging": true,
             "AllowDownloadingSource": true,
 			"includeSourceInSymbolFile": true
-        },
+        }
     },
     "CyclomaticComplexityThreshold": 10,
     "SubscriberNamingPattern": "{EventSource}_{EventName}[_{ElementName}]"
