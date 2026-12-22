@@ -2,8 +2,7 @@
     "Manifest": {
         "Publisher": {
             "AllowPattern": "^Acora Limited\\.$"
-        },
-		"ContextSensitiveHelpUrl": { "AllowPattern": "^https://help\\.contoso\\.example/.+$" },
+        },	
 		"RequiredFeatures": ["NoImplicitWith"],
 		"DisallowSuppressWarnings": true
         "ResourceExposurePolicy": {
