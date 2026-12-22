@@ -1,9 +1,0 @@
-{
-    "Manifest": {
-        "Publisher": {
-            "AllowPattern": "^Acora Limited\\.$"
-        }
-    },
-    "CyclomaticComplexityThreshold": 10,
-    "SubscriberNamingPattern": "{EventSource}_{EventName}[_{ElementName}]"
-}

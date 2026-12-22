@@ -1,0 +1,17 @@
+{
+    "Manifest": {
+        "Publisher": {
+            "AllowPattern": "^Acora Limited\\.$"
+        },
+		"ContextSensitiveHelpUrl": { "AllowPattern": "^https://help\\.contoso\\.example/.+$" },
+		"RequiredFeatures": ["NoImplicitWith"],
+		"DisallowSuppressWarnings": true
+        "ResourceExposurePolicy": {
+            "AllowDebugging": true,
+            "AllowDownloadingSource": true,
+			"includeSourceInSymbolFile": true
+        },
+    },
+    "CyclomaticComplexityThreshold": 10,
+    "SubscriberNamingPattern": "{EventSource}_{EventName}[_{ElementName}]"
+}
